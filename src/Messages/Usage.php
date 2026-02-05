@@ -17,6 +17,7 @@ use Anthropic\Messages\Usage\ServiceTier;
  *   cacheCreation: null|CacheCreation|CacheCreationShape,
  *   cacheCreationInputTokens: int|null,
  *   cacheReadInputTokens: int|null,
+ *   inferenceGeo: string|null,
  *   inputTokens: int,
  *   outputTokens: int,
  *   serverToolUse: null|ServerToolUsage|ServerToolUsageShape,
@@ -45,6 +46,12 @@ final class Usage implements BaseModel
      */
     #[Required('cache_read_input_tokens')]
     public ?int $cacheReadInputTokens;
+
+    /**
+     * The geographic region where inference was performed for this request.
+     */
+    #[Required('inference_geo')]
+    public ?string $inferenceGeo;
 
     /**
      * The number of input tokens which were used.
@@ -81,6 +88,7 @@ final class Usage implements BaseModel
      *   cacheCreation: ...,
      *   cacheCreationInputTokens: ...,
      *   cacheReadInputTokens: ...,
+     *   inferenceGeo: ...,
      *   inputTokens: ...,
      *   outputTokens: ...,
      *   serverToolUse: ...,
@@ -95,6 +103,7 @@ final class Usage implements BaseModel
      *   ->withCacheCreation(...)
      *   ->withCacheCreationInputTokens(...)
      *   ->withCacheReadInputTokens(...)
+     *   ->withInferenceGeo(...)
      *   ->withInputTokens(...)
      *   ->withOutputTokens(...)
      *   ->withServerToolUse(...)
@@ -119,6 +128,7 @@ final class Usage implements BaseModel
         CacheCreation|array|null $cacheCreation,
         ?int $cacheCreationInputTokens,
         ?int $cacheReadInputTokens,
+        ?string $inferenceGeo,
         int $inputTokens,
         int $outputTokens,
         ServerToolUsage|array|null $serverToolUse,
@@ -129,6 +139,7 @@ final class Usage implements BaseModel
         $self['cacheCreation'] = $cacheCreation;
         $self['cacheCreationInputTokens'] = $cacheCreationInputTokens;
         $self['cacheReadInputTokens'] = $cacheReadInputTokens;
+        $self['inferenceGeo'] = $inferenceGeo;
         $self['inputTokens'] = $inputTokens;
         $self['outputTokens'] = $outputTokens;
         $self['serverToolUse'] = $serverToolUse;
@@ -170,6 +181,17 @@ final class Usage implements BaseModel
     {
         $self = clone $this;
         $self['cacheReadInputTokens'] = $cacheReadInputTokens;
+
+        return $self;
+    }
+
+    /**
+     * The geographic region where inference was performed for this request.
+     */
+    public function withInferenceGeo(?string $inferenceGeo): self
+    {
+        $self = clone $this;
+        $self['inferenceGeo'] = $inferenceGeo;
 
         return $self;
     }
