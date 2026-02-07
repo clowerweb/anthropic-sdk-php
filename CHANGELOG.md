@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.6.0 (2026-02-07)
+
+Full Changelog: [v0.5.0...v0.6.0](https://github.com/anthropics/anthropic-sdk-php/compare/v0.5.0...v0.6.0)
+
+### Features
+
+* add Bedrock client ([#273](https://github.com/anthropics/anthropic-sdk-php/issues/273)) ([0c7fda9](https://github.com/anthropics/anthropic-sdk-php/commit/0c7fda95f3ba1eed97e30c095b233311f473af33))
+* add Foundry client ([#307](https://github.com/anthropics/anthropic-sdk-php/issues/307)) ([b53d361](https://github.com/anthropics/anthropic-sdk-php/commit/b53d361d66ebb70fa68f32d8aef3bf51d3d65caa))
+* add Vertex client ([#264](https://github.com/anthropics/anthropic-sdk-php/issues/264)) ([c0afb85](https://github.com/anthropics/anthropic-sdk-php/commit/c0afb85fd8b0925289c67aa05ca821dd72dda46b))
+* **api:** manual updates ([af1e8a1](https://github.com/anthropics/anthropic-sdk-php/commit/af1e8a132f142b863a00d2e9652084b1cbf2c63a))
+* use `$_ENV` aware getenv helper ([ea4d6c5](https://github.com/anthropics/anthropic-sdk-php/commit/ea4d6c560c4db28527947bf72c387694dd2ea1fb))
+* warn when thinking is enabled for certain models ([#305](https://github.com/anthropics/anthropic-sdk-php/issues/305)) ([36f56ec](https://github.com/anthropics/anthropic-sdk-php/commit/36f56ec9c503a30d9708e225dea0d8289713e822))
+
+
+### Chores
+
+* add exception message to `Util::getenv()` and add tests ([#309](https://github.com/anthropics/anthropic-sdk-php/issues/309)) ([c6705fe](https://github.com/anthropics/anthropic-sdk-php/commit/c6705fe580e29527e2c7ddb6f8fb1251b514bdb1))
+* add usage sections for the Bedrock and Vertex clients ([#303](https://github.com/anthropics/anthropic-sdk-php/issues/303)) ([30b96fc](https://github.com/anthropics/anthropic-sdk-php/commit/30b96fc1d97dba5fa064827b4276b56dedddaba7))
+* **ci:** remove claude-code-review workflow ([95b27c8](https://github.com/anthropics/anthropic-sdk-php/commit/95b27c8e6d7af661fd526520ec8bc8e26a03fa4b))
+* integrate latest API updates into Bedrock and Vertex clients ([#308](https://github.com/anthropics/anthropic-sdk-php/issues/308)) ([d1efd03](https://github.com/anthropics/anthropic-sdk-php/commit/d1efd03c3843c92ddb47c1c53e7fa0861b4cf9a1))
+* **internal:** php cs fixer should not be memory limited ([9ac7fde](https://github.com/anthropics/anthropic-sdk-php/commit/9ac7fde200fbc05d96113fa6501d908d8c42b860))
+
 ## 0.5.0 (2026-01-30)
 
 Full Changelog: [v0.4.0...v0.5.0](https://github.com/anthropics/anthropic-sdk-php/compare/v0.4.0...v0.5.0)
